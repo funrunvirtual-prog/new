@@ -1,0 +1,213 @@
+<!DOCTYPE html>  <html lang="id">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>FAQ – Aetletic Virtual Run</title>  <style>  
+body {  
+    margin: 0;  
+    font-family: Arial, sans-serif;  
+    background: #fff;  
+    color: #222;  
+}  
+  
+/* HERO BACKGROUND */  
+.faq-header {  
+    position: relative;  
+    width: 100%;  
+    height: 350px;  
+    background-image: url('https://images.unsplash.com/photo-1552674605-db6ffd4facb5');
+    background-size: cover;  
+    background-position: center;  
+    display: flex;  
+    align-items: center;  
+    justify-content: center;  
+}  
+  
+.faq-header::before {  
+    content: "";  
+    position: absolute;  
+    inset: 0;  
+    background: rgba(0, 0, 0, 0.45);  
+}  
+  
+.faq-header h1 {  
+    position: relative;  
+    color: #fff;  
+    font-size: 36px;  
+    text-align: center;  
+    z-index: 1;  
+}  
+  
+/* CONTENT */  
+.container {  
+    max-width: 800px;  
+    margin: auto;  
+    padding: 40px 20px;  
+}  
+  
+.faq-item {  
+    border-bottom: 1px solid #ddd;  
+    margin-bottom: 10px;  
+}  
+  
+.faq-question {  
+    background: none;  
+    border: none;  
+    width: 100%;  
+    text-align: left;  
+    padding: 18px 0;  
+    font-size: 18px;  
+    font-weight: bold;  
+    cursor: pointer;  
+    position: relative;  
+}  
+  
+.faq-question::after {  
+    content: "▾";  
+    position: absolute;  
+    right: 0;  
+    font-size: 18px;  
+}  
+  
+.faq-question.active::after {  
+    content: "▴";  
+}  
+  
+.faq-answer {  
+    max-height: 0;  
+    overflow: hidden;  
+    transition: max-height 0.3s ease;  
+    font-size: 16px;  
+    line-height: 1.6;  
+    color: #444;  
+    padding-right: 10px;  
+}  
+  
+.faq-answer p {  
+    margin: 0 0 15px 0;  
+}  
+
+/* BUTTON STYLE HITAM */
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.button {
+    display: block;
+    text-align: center;
+    padding: 14px 20px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.button:hover {
+    background: #333;
+    transform: translateY(-2px);
+}
+</style>  </head>  <body>  <!-- HERO -->  <div class="faq-header">  
+    <h1>Frequently Asked Questions</h1>  
+</div>  <div class="container">  <div class="faq-item">  
+<button class="faq-question">Apa itu Virtual Run?</button>  
+<div class="faq-answer">  
+<p>Virtual Run adalah kegiatan lari yang bisa dilakukan di mana saja dan kapan saja selama periode event berlangsung. Peserta hanya perlu mencatat jarak dan waktu tempuh menggunakan aplikasi tracking lalu mengunggah hasilnya sebagai bukti.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Bagaimana cara mendaftar?</button>  
+<div class="faq-answer">  
+<p>Pendaftaran dapat dilakukan melalui link yang tersedia di profil kami atau melalui pesan Instagram. Isi data diri dan lakukan pembayaran sesuai petunjuk.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Aplikasi tracking apa yang bisa digunakan?</button>  
+<div class="faq-answer">  
+<p>Aplikasi yang bisa digunakan antara lain Strava, Nike Run Club, Google Fit, Adidas Running, atau aplikasi serupa yang mencatat jarak dan waktu tempuh.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Apakah ada ketentuan khusus mengenai jarak lari?</button>  
+<div class="faq-answer">  
+<p>Pastikan jarak tempuh sesuai dengan ketentuan event yang diikuti, yaitu 10 km, 12,5 km, 15 km, 17,5 km, 20 km, 22,5 km, 25 km, atau jarak lain yang telah ditetapkan dalam event. Hasil lari dengan jarak yang kurang dari ketentuan tidak akan diterima.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Bagaimana cara menyelesaikan target jarak lari?</button>  
+<div class="faq-answer">  
+<p>Anda dapat menyelesaikan target jarak dengan multiple run (dicicil sampai mencapai target) atau single run (seluruh jarak dalam sekali lari). Periksa ketentuan event untuk mengetahui aturan yang digunakan.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Bagaimana cara submit hasil lari?</button>  
+<div class="faq-answer">  
+<p>Setelah menyelesaikan lari, peserta diminta untuk mengambil tangkapan layar hasil lari dari aplikasi tracking yang digunakan. Selanjutnya, kirimkan bukti hasil lari tersebut beserta eBIB peserta melalui WhatsApp kepada admin.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Bagaimana cara submit hasil lari multiple run?</button>  
+<div class="faq-answer">  
+<p>Peserta kategori multiple run memiliki dua opsi untuk submit hasil lari:</p>  
+<p>1) Mengirimkan setiap hasil sesi lari secara terpisah segera setelah menyelesaikan masing-masing sesi.</p>  
+<p>2) Mengumpulkan semua bukti hasil lari dan mengirimkannya sekaligus setelah total jarak yang ditentukan telah tercapai.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Apa hadiah yang akan saya dapatkan?</button>  
+<div class="faq-answer">  
+<p>Setiap peserta akan mendapatkan medali, jersey dan e-sertifikat finisher. Peserta yang memenuhi kriteria tertentu juga berkesempatan mendapatkan hadiah tambahan tergantung ketersediaan pada event.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Kapan saya mendapatkan hadiahnya?</button>  
+<div class="faq-answer">  
+<p>E-sertifikat akan dikirimkan segera setelah peserta berhasil menyelesaikan jarak dan mengirimkan hasil lari yang sesuai. Sementara itu, medali dan jersey akan dikirimkan setelah event berakhir dan hasil lari peserta telah diverifikasi sepenuhnya.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Apa saja tema yang tersedia dalam virtual run ini?</button>  
+<div class="faq-answer">  
+<p>Tema utama untuk virtual run ini mengusung enam kota yang termasuk dalam World Marathon Majors, yaitu Tokyo, Boston, London, Berlin, Chicago, dan New York City, serta tema tambahan dengan tema World.</p>  
+<p>Dengan dipisahnya tema-tema ini, medali gabungan ditiadakan, memberi kesempatan bagi peserta untuk fokus pada pencapaian masing-masing tema.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Bagaimana cara mengetahui tanggal event?</button>  
+<div class="faq-answer">  
+<p>Jadwal event setiap tahun dapat berubah, tergantung pada ketentuan yang ditetapkan oleh Aetletic. Semua informasi terkait jadwal event akan kami bagikan melalui Instagram resmi kami. Pastikan untuk mengikuti akun Instagram kami @aetletic.virtualrun agar tetap mendapatkan pembaruan terkini.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Apakah desain jersey dan medali akan sama setiap tahun?</button>  
+<div class="faq-answer">  
+<p>Meskipun tema event seperti Tokyo, Boston, dan lainnya tetap hadir setiap tahun, desain jersey dan medali akan selalu diperbarui dan berbeda setiap edisinya, memungkinkan peserta mengoleksi medali dan jersey yang unik.</p>  
+</div>  
+</div>  <div class="faq-item">  
+<button class="faq-question">Apakah saya bisa membeli jersey dan medali dari event sebelumnya?</button>  
+<div class="faq-answer">  
+<p>Desain jersey dan medali hanya diproduksi untuk setiap event yang sedang berlangsung, dan tidak diproduksi di luar periode event tersebut. Namun, ada kemungkinan desain yang sama akan diproduksi ulang di masa mendatang untuk edisi khusus.</p>  
+</div>  
+</div>  
+
+<div class="button-group">
+
+<a href="https://wa.me/6287828928601" class="button" target="_blank">
+Hubungi Kami – WhatsApp
+</a>
+
+<a href="https://www.instagram.com/virtual_fun_run.id?igsh=NHhycWl6bjVqYW04"
+   class="button" target="_blank">
+Instagram Aetletic Virtual Run
+</a>
+
+<a href="LINK_GOOGLE_FORM_KAMU"
+   class="button" target="_blank">
+DAFTAR SEKARANG
+</a>
+
+</div></div>  <script>  
+const questions = document.querySelectorAll('.faq-question');  
+questions.forEach(btn => {  
+    btn.addEventListener('click', () => {  
+        btn.classList.toggle('active');  
+        const ans = btn.nextElementSibling;  
+        ans.style.maxHeight = ans.style.maxHeight ? null : ans.scrollHeight + "px";  
+    });  
+});  
+</script>  </body>  
+</html>
